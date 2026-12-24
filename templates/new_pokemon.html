@@ -13,24 +13,39 @@
         <h2>New Pokemon Form</h2>
       </div>
       <div class="card-body">
-        <form>
+        <form method="post">
           <div class="mb-3">
-            <label for="exampleInputEmail1" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            <label for="code" class="form-label">Pokemon Code</label>
+            <input type="text" class="form-control" id="code" name="code">            
           </div>
           <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="exampleInputPassword1">
+            <label for="name" class="form-label">Pokemon Name</label>
+            <input type="text" class="form-control" id="name" name="name">            
           </div>
-          <div class="mb-3 form-check">
-            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+          <div class="mb-3">
+            <label for="height" class="form-label">Pokemon Height</label>
+            <input type="text" class="form-control" id="height" name="height">            
           </div>
-          <button type="submit" class="btn btn-primary">Submit</button>
+          <div class="mb-3">
+            <label for="weight" class="form-label">Pokemon Weight</label>
+            <input type="text" class="form-control" id="weight" name="weight">            
+          </div>
+          <div class="mb-3">
+            <label for="details" class="form-label">Pokemon's Details</label>
+            <textarea class="form-control" id="details" name="details" rows="2"></textarea>            
+          </div>
+          
+          <div class="mb-3">
+            <label for="image_url" class="form-label">Image URL</label>
+            <input type="text" class="form-control" id="image_url" name="image_url">            
+          </div>
+          
+          
+          <button type="submit" class="btn btn-outline-success">
+            <i class="bi bi-plus-square-fill"></i> Add New Pokemon
+          </button>
         </form>
       </div>
     </div>
   </div>
 {% endblock %}
-

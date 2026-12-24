@@ -1,0 +1,51 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+  {{title}}
+{% endblock %}
+
+{% block content %}
+  <div class="container mt-3">
+    <h1>{{title}}</h1>
+    <hr>
+    <div class="card mt-3">
+      <div class="card-header">
+        <h2>Update Pokemon Form</h2>
+      </div>
+      <div class="card-body">
+        <form method="post">
+          <div class="mb-3">
+            <label for="code" class="form-label">Pokemon Code</label>
+            <input disabled type="text" class="form-control" id="code" name="code" value="{{pokemon.code}}">            
+          </div>
+          <div class="mb-3">
+            <label for="name" class="form-label">Pokemon Name</label>
+            <input disabled type="text" class="form-control" id="name" name="name" value="{{pokemon.name}}">            
+          </div>
+          <div class="mb-3">
+            <label for="height" class="form-label">Pokemon Height</label>
+            <input disabled type="text" class="form-control" id="height" name="height" value="{{pokemon.height}}">            
+          </div>
+          <div class="mb-3">
+            <label for="weight" class="form-label">Pokemon Weight</label>
+            <input disabled type="text" class="form-control" id="weight" name="weight" value="{{pokemon.weight}}">            
+          </div>
+          <div class="mb-3">
+            <label for="details" class="form-label">Pokemon's Details</label>
+            <textarea class="form-control" id="details" name="details" rows="2">{{pokemon.details}}</textarea>            
+          </div>
+          
+          <div class="mb-3">
+            <label for="image_url" class="form-label">Image URL</label>
+            <input type="text" class="form-control" id="image_url" name="image_url" value="{{pokemon.image_url}}">            
+          </div>
+          
+          
+          <button type="submit" class="btn btn-outline-success">
+            <i class="bi bi-pencil-square-fill"></i> Update Pokemon
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+{% endblock %}
